@@ -1,0 +1,30 @@
+/*html {
+    scroll-behavior: smooth;
+    scroll-margin-top: 5000px;
+}*/
+html {
+     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-size: 18px;
+    font-weight: lighter;
+    margin: 20px;
+    background-color: rgb(253, 253, 252)
+
+
+}
+.navbar ol{
+    list-style-type: center;
+    background-color: rgb(19, 18, 18);
+    padding: 50px;
+
+}
+.navbar a{ 
+    color: rgb(255, 166, 0);
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.navbar li{
+    float: left;
+}
