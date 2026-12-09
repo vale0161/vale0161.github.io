@@ -3,8 +3,8 @@
     scroll-margin-top: 5000px;
 }*/
 html {
-     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-style: italic;
+    font-family: sans-serif;
+    font-style: normal;
     font-size: 18px;
     font-weight: lighter;
     margin: 20px;
@@ -12,10 +12,18 @@ html {
 
 
 }
+
+#logo{
+    float: left;
+    margin-right: 10px;
+    height: 50px;
+    width: 50px;
+}
 .navbar ol{
     list-style-type: center;
     background-color: rgb(19, 18, 18);
     padding: 50px;
+    text-decoration: none;
 
 }
 .navbar a{ 
@@ -27,4 +35,5 @@ html {
 }
 .navbar li{
     float: left;
+    text-decoration: none;
 }
