@@ -19,21 +19,23 @@ html {
     height: 50px;
     width: 50px;
 }
-.navbar ol{
+.navbar ul{
     list-style-type: center;
     background-color: rgb(19, 18, 18);
     padding: 50px;
     text-decoration: none;
 
 }
+
+.navbar li:hover{
+    background-color:  rgb(255, 166, 0);
+    color: rgb(19, 18, 18);
+}
+
 .navbar a{ 
-    color: rgb(255, 166, 0);
-    text-decoration: none;
+   color: rgb(255, 166, 0);
+   text-decoration: none;
     padding: 15px;
     display: block;
     text-align: center;
-}
-.navbar li{
-    float: left;
-    text-decoration: none;
 }
