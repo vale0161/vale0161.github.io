@@ -56,6 +56,14 @@ html {
     display: block;
     text-align: center;
 }
+.home{
+    background-color: rgb(19, 18, 18);
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+    margin: 20px;
+    
+}
 
 .home{
     background-image: url(/final-project/img/main-banner.jpg);
@@ -70,19 +78,20 @@ html {
     padding-top: 100px;
 }
 
-box.home{
-    background-color: rgb(19, 18, 18);
-    padding: 20px;
-    border-radius: 5px;
-    
-}
 
 #button{
     background-color: rgb(255, 166, 0);
     color: rgb(19, 18, 18);
-    padding: 15px 30px;
+    padding: 30px 50px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
     font-size: 18px;
+}
+
+img#about-us{
+padding: 80px;
+width: 20%;
+height: 50%;
+
 }
