@@ -91,12 +91,48 @@ html {
     font-size: 18px;
 }
 
-.container{
-    width: 100%;
-    border: none;
+.container.about-us{
+    width: auto;
+    height: 22rem;
     background-color: rgb(243, 214, 160);
+    padding: 30px;
+    margin: 20px;
+    
 }
 
+
+
+.about-us h2{
+    padding: 10px;
+    margin: 10px;
+    font-family:" Gadget" , sans-serif;
+    color: black;
+    font-size: 80px;
+    overflow: hidden;
+
+}
+
+.about-us p{
+    font-family:" Gadget" , sans-serif;
+    color: black;
+    font-size: 30px;
+    text-align: left;
+    font-weight: normal;
+    line-height: 1rem;
+ 
+}
+
+
+#about-us{
+    float: left;
+    margin-right: 20px;
+    width: 40%;
+    height: 22rem;
+}
+
+.about-us p{
+    line-height: 2rem;
+}
 
 .services{
   display:grid;
