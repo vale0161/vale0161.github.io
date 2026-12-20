@@ -137,15 +137,12 @@ html {
     font-size: 70px;
     overflow: hidden;
     font-weight: bold;
-
 }
 .services {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  max-width: 1000px;
-  padding: 20px;
-  margin: 60px;
+ grid-template-columns: 1fr 1fr;
+ grid-template-rows: 1fr 1fr 1fr;
+ gap: 20px;
 }
 
 .services img {
@@ -156,31 +153,33 @@ html {
 
 .h{
     font-weight: bold;
-    font-size: xx-large;
+    font-size: 40px;
+    padding: 20px;
 }
+
+.sp{
+padding: 20px;
+font-size: 25px;
+}
+
 .btn {
   display: inline-block;
-  text-decoration: none;
-  text-align: center;
   background-color: rgb(0, 0, 0);
   color: rgb(255, 255, 255);
-  padding: 30px 70px;
-  margin: auto;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 25px;
+  padding: 40px 260px;
+  margin: 30px;
+  font-size: 30px;
+
 }
 
 .digital{
-  grid-column: span 2;
+  grid-column: 1;
   background-color: rgb(243, 214, 160);
 
 }
 
-
 .marketing{
-  grid-column: span 2;
+  grid-column: 2;
   background-color: rgb(243, 214, 160);
 
 }
@@ -199,7 +198,7 @@ html {
 
 .print{
   grid-column: 3 / 3;
-  grid-row: 2 / 4;
+  grid-row: 2 / 3;
   background-color: rgb(243, 214, 160);
 }
 
@@ -209,7 +208,7 @@ html {
     background-size:cover;
     background-repeat: no-repeat;
     color:rgb(251, 251, 251);
-    padding: 20px;
+    /*padding: 20px;*/
 
 }
 
