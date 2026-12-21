@@ -208,7 +208,6 @@ font-size: 25px;
     background-size:cover;
     background-repeat: no-repeat;
     color:rgb(251, 251, 251);
-    /*padding: 20px;*/
 
 }
 
@@ -225,33 +224,41 @@ font-size: 25px;
   font-size: 25px;
 }
 
-.team{
-display: grid;
-grid-template-columns: repeat(2, 1020px);
-grid-row: repeat(2, 610px);
-background-color: rgb(243, 214, 160);
-
+.team {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  background-color: rgb(243, 214, 160);
 }
 
-.jonh{
-grid-column: 1;
-width: 1020px;
-height: 610px;
+.j {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
 }
 
-.ceo{
- grid-column: 1 / 2;
- font-size: large;
- position: left;
- 
+.info1 {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
 }
 
-.bob{
-grid-column: 2 / 1;
-grid-row: 2 / 2;
-width: 1020px;
-height: 610px;
+.info2 {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
 }
+
+.b {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+}
+
+.john,
+.bob {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
 
 
 #name{
@@ -259,9 +266,16 @@ position: top;
 
 }
 
-#nm{
-    position: bottom;
+.pa{
+display: grid;
+grid-template-columns: 1fr 1fr;
 }
+
+.fom{
+grid-column: 1;
+    font-size: large;
+}
+
 #sd{
     background-color: black;
     color: rgb(255, 166, 0);
@@ -269,17 +283,14 @@ position: top;
     font-size: 35px;
 }
 
-#ac{
-    position: right;
-    padding: 50vh;
-    margin: 60px;
-
+.ma{
+    grid-column: 2;
 }
 
 .table1{
 width: 100vh;
 height: 10vh;
-font-weight: lighter
+font-weight: lighter;
 margin: 40px;
 overflow: hidden;
 }
