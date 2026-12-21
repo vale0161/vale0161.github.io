@@ -1,7 +1,4 @@
-/*html {
-    scroll-behavior: smooth;
-    scroll-margin-top: 5000px;
-}*/
+
 html {
     font-family: sans-serif;
     font-style: normal;
@@ -27,9 +24,7 @@ html {
     font-size: 30px;
     
 }
-.icons{
 
-}
 #search input[type="text"] {
     size: 1fr;
     padding: 10px;
